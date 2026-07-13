@@ -1,0 +1,14 @@
+name: context
+
+on:
+    push:
+        branches:
+            - main
+
+jobs:
+    repository:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: actual repository
+              run: echo "Repository: ${{ github.repository }}"
