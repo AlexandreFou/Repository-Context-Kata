@@ -11,4 +11,4 @@ jobs:
 
         steps:
             - name: actual repository
-              run: echo "Repository: ${{ github.repository }}"
+              run: 'echo "Repository: ${{ github.repository }}"'
